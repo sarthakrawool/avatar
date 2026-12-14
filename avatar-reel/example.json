@@ -1,0 +1,4 @@
+[
+  {"video":"line.mp4","audio":"line.wav","in":0.08,"out":2.48,"zoom":[1,1.06],"title":"01","captions":[[0,1.08,"That question"],[1.08,2.4,"you keep getting?"]]},
+  {"video":"answer.mp4","audio":"answer.wav","in":0,"out":2,"zoom":[1.07,1],"captions":[[0,0.88,"That's your"],[0.88,2,"next video."]]}
+]

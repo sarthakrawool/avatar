@@ -1,0 +1,1 @@
+Open a coding agent with local Terminal access on your Mac. Paste COPY-PROMPT.txt into its chat. If you already cloned this repo, open it as your workspace and skip the clone. Read README.md for prerequisites, privacy and troubleshooting.
